@@ -1,0 +1,802 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries",
+    "lot_size": 250,
+    "sector": "Energy",
+    "market_cap_cr": 1780000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services",
+    "lot_size": 175,
+    "sector": "IT",
+    "market_cap_cr": 1120000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank",
+    "lot_size": 550,
+    "sector": "Banking",
+    "market_cap_cr": 1280000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel",
+    "lot_size": 475,
+    "sector": "Telecom",
+    "market_cap_cr": 920000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank",
+    "lot_size": 700,
+    "sector": "Banking",
+    "market_cap_cr": 860000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "INFY",
+    "name": "Infosys",
+    "lot_size": 400,
+    "sector": "IT",
+    "market_cap_cr": 620000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "lot_size": 750,
+    "sector": "Banking",
+    "market_cap_cr": 720000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "LICI",
+    "name": "Life Insurance Corp",
+    "lot_size": 300,
+    "sector": "Insurance",
+    "market_cap_cr": 580000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ITC",
+    "name": "ITC Limited",
+    "lot_size": 1600,
+    "sector": "FMCG",
+    "market_cap_cr": 560000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever",
+    "lot_size": 300,
+    "sector": "FMCG",
+    "market_cap_cr": 580000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "LT",
+    "name": "Larsen & Toubro",
+    "lot_size": 150,
+    "sector": "Infra",
+    "market_cap_cr": 480000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance",
+    "lot_size": 125,
+    "sector": "NBFC",
+    "market_cap_cr": 450000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies",
+    "lot_size": 350,
+    "sector": "IT",
+    "market_cap_cr": 420000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank",
+    "lot_size": 625,
+    "sector": "Banking",
+    "market_cap_cr": 380000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "MARUTI",
+    "name": "Maruti Suzuki",
+    "lot_size": 50,
+    "sector": "Auto",
+    "market_cap_cr": 360000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical",
+    "lot_size": 350,
+    "sector": "Pharma",
+    "market_cap_cr": 410000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "TITAN",
+    "name": "Titan Company",
+    "lot_size": 175,
+    "sector": "Consumer",
+    "market_cap_cr": 300000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "NTPC",
+    "name": "NTPC",
+    "lot_size": 1500,
+    "sector": "Power",
+    "market_cap_cr": 340000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement",
+    "lot_size": 50,
+    "sector": "Cement",
+    "market_cap_cr": 320000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises",
+    "lot_size": 300,
+    "sector": "Conglomerate",
+    "market_cap_cr": 280000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corp",
+    "lot_size": 2700,
+    "sector": "Power",
+    "market_cap_cr": 270000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ONGC",
+    "name": "Oil & Natural Gas",
+    "lot_size": 1925,
+    "sector": "Energy",
+    "market_cap_cr": 320000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra",
+    "lot_size": 350,
+    "sector": "Auto",
+    "market_cap_cr": 340000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "name": "Bajaj Finserv",
+    "lot_size": 500,
+    "sector": "NBFC",
+    "market_cap_cr": 260000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "WIPRO",
+    "name": "Wipro",
+    "lot_size": 1500,
+    "sector": "IT",
+    "market_cap_cr": 280000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "COALINDIA",
+    "name": "Coal India",
+    "lot_size": 1350,
+    "sector": "Mining",
+    "market_cap_cr": 260000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel",
+    "lot_size": 550,
+    "sector": "Metals",
+    "market_cap_cr": 180000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India",
+    "lot_size": 40,
+    "sector": "FMCG",
+    "market_cap_cr": 220000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "name": "JSW Steel",
+    "lot_size": 675,
+    "sector": "Metals",
+    "market_cap_cr": 240000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints",
+    "lot_size": 200,
+    "sector": "Consumer",
+    "market_cap_cr": 225000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports",
+    "lot_size": 400,
+    "sector": "Infra",
+    "market_cap_cr": 250000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra",
+    "lot_size": 600,
+    "sector": "IT",
+    "market_cap_cr": 145000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries",
+    "lot_size": 250,
+    "sector": "Cement",
+    "market_cap_cr": 165000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HINDALCO",
+    "name": "Hindalco Industries",
+    "lot_size": 1400,
+    "sector": "Metals",
+    "market_cap_cr": 145000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "CIPLA",
+    "name": "Cipla",
+    "lot_size": 650,
+    "sector": "Pharma",
+    "market_cap_cr": 115000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr Reddy's Labs",
+    "lot_size": 125,
+    "sector": "Pharma",
+    "market_cap_cr": 98000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "name": "Tata Motors",
+    "lot_size": 550,
+    "sector": "Auto",
+    "market_cap_cr": 250000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals",
+    "lot_size": 125,
+    "sector": "Healthcare",
+    "market_cap_cr": 95000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors",
+    "lot_size": 175,
+    "sector": "Auto",
+    "market_cap_cr": 140000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "name": "Divi's Laboratories",
+    "lot_size": 100,
+    "sector": "Pharma",
+    "market_cap_cr": 128000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto",
+    "lot_size": 75,
+    "sector": "Auto",
+    "market_cap_cr": 245000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "name": "Hero MotoCorp",
+    "lot_size": 150,
+    "sector": "Auto",
+    "market_cap_cr": 85000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "name": "IndusInd Bank",
+    "lot_size": 500,
+    "sector": "Banking",
+    "market_cap_cr": 82000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "name": "Britannia Industries",
+    "lot_size": 150,
+    "sector": "FMCG",
+    "market_cap_cr": 125000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer",
+    "lot_size": 550,
+    "sector": "FMCG",
+    "market_cap_cr": 105000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum",
+    "lot_size": 1800,
+    "sector": "Energy",
+    "market_cap_cr": 135000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance",
+    "lot_size": 1100,
+    "sector": "Insurance",
+    "market_cap_cr": 118000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "SBILIFE",
+    "name": "SBI Life Insurance",
+    "lot_size": 750,
+    "sector": "Insurance",
+    "market_cap_cr": 152000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "PIDILITIND",
+    "name": "Pidilite Industries",
+    "lot_size": 250,
+    "sector": "Chemicals",
+    "market_cap_cr": 150000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HAVELLS",
+    "name": "Havells India",
+    "lot_size": 500,
+    "sector": "Consumer",
+    "market_cap_cr": 105000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "DLF",
+    "name": "DLF Limited",
+    "lot_size": 825,
+    "sector": "Realty",
+    "market_cap_cr": 195000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "VEDL",
+    "name": "Vedanta",
+    "lot_size": 1300,
+    "sector": "Metals",
+    "market_cap_cr": 165000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements",
+    "lot_size": 900,
+    "sector": "Cement",
+    "market_cap_cr": 135000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer",
+    "lot_size": 500,
+    "sector": "FMCG",
+    "market_cap_cr": 120000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "SIEMENS",
+    "name": "Siemens",
+    "lot_size": 75,
+    "sector": "Capital Goods",
+    "market_cap_cr": 210000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "INDIGO",
+    "name": "InterGlobe Aviation",
+    "lot_size": 300,
+    "sector": "Aviation",
+    "market_cap_cr": 195000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "LTIM",
+    "name": "LTIMindtree",
+    "lot_size": 150,
+    "sector": "IT",
+    "market_cap_cr": 155000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BEL",
+    "name": "Bharat Electronics",
+    "lot_size": 2850,
+    "sector": "Defence",
+    "market_cap_cr": 205000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics",
+    "lot_size": 150,
+    "sector": "Defence",
+    "market_cap_cr": 280000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "IOC",
+    "name": "Indian Oil Corp",
+    "lot_size": 3250,
+    "sector": "Energy",
+    "market_cap_cr": 195000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "BANKBARODA",
+    "name": "Bank of Baroda",
+    "lot_size": 2925,
+    "sector": "Banking",
+    "market_cap_cr": 125000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
+    "lot_size": 8000,
+    "sector": "Banking",
+    "market_cap_cr": 110000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "CANBK",
+    "name": "Canara Bank",
+    "lot_size": 5400,
+    "sector": "Banking",
+    "market_cap_cr": 95000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "IRFC",
+    "name": "Indian Railway Finance",
+    "lot_size": 4250,
+    "sector": "Finance",
+    "market_cap_cr": 185000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "RECLTD",
+    "name": "REC Limited",
+    "lot_size": 1500,
+    "sector": "Finance",
+    "market_cap_cr": 130000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "PFC",
+    "name": "Power Finance Corp",
+    "lot_size": 1300,
+    "sector": "Finance",
+    "market_cap_cr": 145000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "GAIL",
+    "name": "GAIL India",
+    "lot_size": 3100,
+    "sector": "Energy",
+    "market_cap_cr": 120000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "NMDC",
+    "name": "NMDC",
+    "lot_size": 3000,
+    "sector": "Mining",
+    "market_cap_cr": 65000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "SAIL",
+    "name": "Steel Authority of India",
+    "lot_size": 4700,
+    "sector": "Metals",
+    "market_cap_cr": 52000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences",
+    "lot_size": 900,
+    "sector": "Pharma",
+    "market_cap_cr": 98000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "LUPIN",
+    "name": "Lupin",
+    "lot_size": 425,
+    "sector": "Pharma",
+    "market_cap_cr": 85000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "AUROPHARMA",
+    "name": "Aurobindo Pharma",
+    "lot_size": 550,
+    "sector": "Pharma",
+    "market_cap_cr": 68000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "BIOCON",
+    "name": "Biocon",
+    "lot_size": 2300,
+    "sector": "Pharma",
+    "market_cap_cr": 42000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "TORNTPHARM",
+    "name": "Torrent Pharma",
+    "lot_size": 250,
+    "sector": "Pharma",
+    "market_cap_cr": 95000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "ALKEM",
+    "name": "Alkem Laboratories",
+    "lot_size": 125,
+    "sector": "Pharma",
+    "market_cap_cr": 62000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "PERSISTENT",
+    "name": "Persistent Systems",
+    "lot_size": 100,
+    "sector": "IT",
+    "market_cap_cr": 78000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "COFORGE",
+    "name": "Coforge",
+    "lot_size": 75,
+    "sector": "IT",
+    "market_cap_cr": 52000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "MPHASIS",
+    "name": "Mphasis",
+    "lot_size": 275,
+    "sector": "IT",
+    "market_cap_cr": 42000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "OFSS",
+    "name": "Oracle Financial Services",
+    "lot_size": 75,
+    "sector": "IT",
+    "market_cap_cr": 92000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "POLYCAB",
+    "name": "Polycab India",
+    "lot_size": 75,
+    "sector": "Consumer",
+    "market_cap_cr": 88000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "DIXON",
+    "name": "Dixon Technologies",
+    "lot_size": 50,
+    "sector": "Consumer",
+    "market_cap_cr": 95000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "VOLTAS",
+    "name": "Voltas",
+    "lot_size": 375,
+    "sector": "Consumer",
+    "market_cap_cr": 48000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "CROMPTON",
+    "name": "Crompton Greaves",
+    "lot_size": 1800,
+    "sector": "Consumer",
+    "market_cap_cr": 25000,
+    "market_cap_bucket": "Small Cap"
+  },
+  {
+    "symbol": "TVSMOTOR",
+    "name": "TVS Motor",
+    "lot_size": 350,
+    "sector": "Auto",
+    "market_cap_cr": 115000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "ASHOKLEY",
+    "name": "Ashok Leyland",
+    "lot_size": 3000,
+    "sector": "Auto",
+    "market_cap_cr": 62000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "MOTHERSON",
+    "name": "Samvardhana Motherson",
+    "lot_size": 4750,
+    "sector": "Auto",
+    "market_cap_cr": 95000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch",
+    "lot_size": 25,
+    "sector": "Auto",
+    "market_cap_cr": 98000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "MRF",
+    "name": "MRF",
+    "lot_size": 5,
+    "sector": "Auto",
+    "market_cap_cr": 55000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "BALKRISIND",
+    "name": "Balkrishna Industries",
+    "lot_size": 300,
+    "sector": "Auto",
+    "market_cap_cr": 48000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "CHOLAFIN",
+    "name": "Cholamandalam Finance",
+    "lot_size": 625,
+    "sector": "NBFC",
+    "market_cap_cr": 125000,
+    "market_cap_bucket": "Large Cap"
+  },
+  {
+    "symbol": "MUTHOOTFIN",
+    "name": "Muthoot Finance",
+    "lot_size": 550,
+    "sector": "NBFC",
+    "market_cap_cr": 72000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "SRF",
+    "name": "SRF Limited",
+    "lot_size": 200,
+    "sector": "Chemicals",
+    "market_cap_cr": 78000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "PIIND",
+    "name": "PI Industries",
+    "lot_size": 150,
+    "sector": "Chemicals",
+    "market_cap_cr": 55000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "UPL",
+    "name": "UPL Limited",
+    "lot_size": 1300,
+    "sector": "Chemicals",
+    "market_cap_cr": 42000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "DABUR",
+    "name": "Dabur India",
+    "lot_size": 1250,
+    "sector": "FMCG",
+    "market_cap_cr": 92000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "MARICO",
+    "name": "Marico",
+    "lot_size": 1200,
+    "sector": "FMCG",
+    "market_cap_cr": 82000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "COLPAL",
+    "name": "Colgate-Palmolive",
+    "lot_size": 350,
+    "sector": "FMCG",
+    "market_cap_cr": 70000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "PAGEIND",
+    "name": "Page Industries",
+    "lot_size": 15,
+    "sector": "Consumer",
+    "market_cap_cr": 48000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "NAUKRI",
+    "name": "Info Edge",
+    "lot_size": 375,
+    "sector": "Internet",
+    "market_cap_cr": 85000,
+    "market_cap_bucket": "Mid Cap"
+  },
+  {
+    "symbol": "ZOMATO",
+    "name": "Eternal (Zomato)",
+    "lot_size": 3375,
+    "sector": "Internet",
+    "market_cap_cr": 215000,
+    "market_cap_bucket": "Large Cap"
+  }
+]

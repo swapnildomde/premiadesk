@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>High IV Option Selling — Top 100 F&O</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <div>
+        <p class="brand-name">PremiaDesk</p>
+        <p class="brand-sub">Top 100 F&O · High IV selling</p>
+      </div>
+    </div>
+    <div class="top-meta">
+      <span class="pill" id="universePill">Universe —</span>
+      <span class="pill accent" id="thresholdPill">IV ≥ 25</span>
+      <span class="pill muted" id="sourcePill">Demo chain</span>
+      <button type="button" class="btn ghost" id="excelBtn" title="Download currently filtered scanner rows as Excel">
+        Download Excel
+      </button>
+      <button type="button" class="btn email-top" id="emailBtn" title="Email high-IV report to swapnildomde@gmail.com">
+        Email report
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="hero-strip">
+      <div>
+        <h1>High IV spots for option selling</h1>
+        <p class="lede">
+          Scan NSE Top 100 F&amp;O for implied volatility <strong>25+</strong> —
+          richer premium, stronger credit setups.
+        </p>
+      </div>
+      <div class="stat-row" id="statRow">
+        <div class="stat"><span class="stat-label">High IV names</span><span class="stat-value" id="statHigh">—</span></div>
+        <div class="stat"><span class="stat-label">Matched</span><span class="stat-value" id="statMatched">—</span></div>
+        <div class="stat"><span class="stat-label">Avg ATM IV</span><span class="stat-value" id="statAvg">—</span></div>
+      </div>
+    </section>
+
+    <section class="filters card-panel">
+      <div class="filter-grid">
+        <label class="field">
+          <span>Stock</span>
+          <select id="stockSelect">
+            <option value="ALL">All Top 100 F&amp;O</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Sector</span>
+          <select id="sectorSelect">
+            <option value="ALL">All sectors</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Market cap</span>
+          <select id="mcapSelect">
+            <option value="ALL">All market caps</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Min price ₹</span>
+          <input type="number" id="minPrice" min="0" step="10" value="0" placeholder="Any" />
+        </label>
+        <label class="field">
+          <span>Max price ₹</span>
+          <input type="number" id="maxPrice" min="0" step="10" value="0" placeholder="Any" />
+        </label>
+        <label class="field">
+          <span>Sort by</span>
+          <select id="sortSelect">
+            <option value="best_iv">IV (high → low)</option>
+            <option value="atr">ATR% month (high → low)</option>
+            <option value="atr_asc">ATR% month (low → high)</option>
+            <option value="price_desc">Price (high → low)</option>
+            <option value="price_asc">Price (low → high)</option>
+            <option value="market_cap">Market cap (high → low)</option>
+            <option value="market_cap_asc">Market cap (low → high)</option>
+            <option value="yield">Premium yield %</option>
+            <option value="premium">₹ / lot</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Min ATR% / mo</span>
+          <input type="number" id="minAtr" min="0" step="0.1" value="0" placeholder="Any" />
+        </label>
+        <label class="field">
+          <span>Max ATR% / mo</span>
+          <input type="number" id="maxAtr" min="0" step="0.1" value="0" placeholder="Any" />
+        </label>
+        <label class="field">
+          <span>Side</span>
+          <select id="sideSelect">
+            <option value="ALL">CE + PE</option>
+            <option value="CE">Calls (CE)</option>
+            <option value="PE">Puts (PE)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Min IV</span>
+          <div class="iv-control">
+            <input type="range" id="minIv" min="15" max="60" step="1" value="25" />
+            <output id="minIvOut">25</output>
+          </div>
+        </label>
+        <label class="field">
+          <span>Expiry</span>
+          <select id="expirySelect">
+            <option value="ALL">All expiries</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Moneyness</span>
+          <select id="moneySelect">
+            <option value="ALL">All</option>
+            <option value="OTM" selected>OTM</option>
+            <option value="ATM">ATM</option>
+            <option value="ITM">ITM</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Max distance %</span>
+          <input type="number" id="maxDist" min="1" max="30" step="0.5" value="10" />
+        </label>
+        <label class="field">
+          <span>Min premium ₹</span>
+          <input type="number" id="minPrem" min="0" step="0.5" value="5" />
+        </label>
+        <div class="field actions">
+          <span>&nbsp;</span>
+          <div class="btn-row">
+            <button type="button" class="btn primary" id="scanBtn">Scan market</button>
+            <button type="button" class="btn ghost" id="refreshLiveBtn" title="Force refresh live NSE data">Refresh live</button>
+            <button type="button" class="btn ghost" id="chainBtn">Strike map</button>
+          </div>
+        </div>
+      </div>
+      <p class="hint">
+        High IV (≥25) on option price = expensive premium → favourable for sellers.
+        Score weights IV edge, premium yield, liquidity, and OTM sweet-spot distance.
+        Email default: <span id="emailToHint">swapnildomde@gmail.com</span>
+      </p>
+    </section>
+
+    <section class="panels">
+      <article class="card-panel table-panel">
+        <div class="panel-head">
+          <h2>Market scanner</h2>
+          <div class="panel-head-actions">
+            <p id="scannerMeta">Loading Top 100…</p>
+            <button type="button" class="btn ghost" id="excelBtnPanel" title="Download currently filtered scanner Excel">Download Excel</button>
+            <button type="button" class="btn ghost" id="emailBtnPanel" title="Email this scan">Email report</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="scannerTable">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Symbol</th>
+                <th>Sector</th>
+                <th>Mcap</th>
+                <th>Spot</th>
+                <th>ATM IV</th>
+                <th>CE IV</th>
+                <th>PE IV</th>
+                <th>Best side</th>
+                <th>Best IV</th>
+                <th>OTM strike</th>
+                <th>Premium</th>
+                <th>₹ / lot</th>
+                <th>Yield %</th>
+                <th>ATR% / mo</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card-panel detail-panel">
+        <div class="panel-head">
+          <h2 id="detailTitle">Strike-level high IV</h2>
+          <div class="panel-head-actions">
+            <p id="detailMeta">Pick a stock to map CE/PE IV &amp; premium.</p>
+            <button type="button" class="btn ghost" id="excelChainBtn" title="Download strike map Excel">Download Excel</button>
+          </div>
+        </div>
+        <div class="detail-summary" id="detailSummary" hidden></div>
+        <div class="table-wrap">
+          <table id="oppTable">
+            <thead>
+              <tr>
+                <th>Side</th>
+                <th>Strike</th>
+                <th>Expiry</th>
+                <th>IV</th>
+                <th>Premium</th>
+                <th>₹ / lot</th>
+                <th>Dist %</th>
+                <th>Money</th>
+                <th>OI</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="empty"><td colspan="10">Select a stock or run Strike map</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Educational scanner — not investment advice. Verify live NSE chain before trading.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
